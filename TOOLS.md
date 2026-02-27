@@ -6,10 +6,10 @@
 
 ```
 ## Gmail
-- 账号: your@gmail.com
+- 账号: xiexingen66@gmail.com
 
 ## 常用命令
-- 查天气: weather Beijing
+- 查天气: weather Changsha
 - 查日历: gog cal today
 ```
 
